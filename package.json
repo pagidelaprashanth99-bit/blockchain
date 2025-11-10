@@ -1,0 +1,21 @@
+{
+  "name": "secure-payment-gateway-final",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "node": "npx hardhat node",
+    "deploy:localhost": "npx hardhat run --network localhost deploy/deploy-local.js",
+    "deploy:sepolia": "npx hardhat run --network sepolia deploy/deploy-sepolia.js",
+    "start:frontend": "cd frontend && npm install && npm run dev"
+  },
+  "devDependencies": {
+    "hardhat": "^2.17.0",
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.0.3"
+  }
+}
